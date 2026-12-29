@@ -187,7 +187,7 @@ const pageMeta = {
   },
   "about.html": {
     title: `About ${brandName} | Enterprise Digital Engineering`,
-    description: `Learn about ${brandName}, a digital engineering team based at Urrahat, Hari Bhushan Nagar, Rewa, MP, building custom websites, school ERPs, AI chatbots, and Python software.`,
+    description: `Learn about ${brandName}, a digital engineering team in front of Shivank Herbal India, Urrahat, Hari Bhushan Nagar, Rewa, MP, building websites, school ERPs, AI chatbots, and Python software.`,
     keywords: "about Infranix Digital, Ritik Kushwaha, software company in Rewa, digital engineering firm Madhya Pradesh, technology consulting India",
     priority: "0.75",
     changefreq: "monthly",
@@ -198,7 +198,7 @@ const pageMeta = {
   },
   "contact.html": {
     title: `Contact ${brandName} | Project Consultation & Quote`,
-    description: `Contact ${brandName} at Urrahat, Hari Bhushan Nagar, Rewa, Madhya Pradesh 486001 for web development, school ERP software, AI chatbots, and Python tools.`,
+    description: `Contact ${brandName} in front of Shivank Herbal India, Urrahat, Hari Bhushan Nagar, Rewa, MP 486001 for web development, school ERP software, AI chatbots, and Python tools.`,
     keywords: "contact Infranix Digital, hire software developer Rewa, software development inquiry, WhatsApp project consultation",
     priority: "0.85",
     changefreq: "monthly",
@@ -381,7 +381,7 @@ const pageFaqs = {
     ["Can Infranix Digital build custom AI chatbots for our business?", "Yes. We build intelligent, custom-trained AI chatbots and conversational assistants for 24/7 customer support, instant FAQ responses, lead qualification, and WhatsApp or CRM integrations, trained specifically on your company's proprietary services and knowledge base."],
     ["Can we hire Infranix Digital for custom Python software & automation?", "Absolutely. We build custom Python desktop software, automated billing engines, report and certificate generators, web scrapers, data pipelines, and administrative automation tools that streamline business operations and eliminate manual repetitive work."],
     ["Do you provide full source code and post-launch maintenance?", "Yes. Upon completion and delivery, clients receive full ownership of the software application and codebase. We also offer dedicated monthly SLA maintenance packages covering server uptime, security patches, backups, and feature improvements."],
-    ["Where is Infranix Digital located and how do we begin?", "Infranix Digital is located at Urrahat, Hari Bhushan Nagar, Rewa, Madhya Pradesh 486001, India, serving clients across India and remotely. You can initiate a project consultation by submitting our contact form, requesting a quote online, or connecting directly on WhatsApp at +91 6266324835."]
+    ["Where is Infranix Digital located and how do we begin?", "Infranix Digital is located in front of Shivank Herbal India, Urrahat, Hari Bhushan Nagar, Rewa, Madhya Pradesh 486001, India, serving clients across India and remotely. You can initiate a project consultation by submitting our contact form, requesting a quote online, or connecting directly on WhatsApp at +91 6266324835."]
   ],
   "pricing.html": [
     ["Can you manage an existing website?", "Yes. Existing websites can be managed, updated, redesigned, fixed, or improved with new features."],
@@ -552,7 +552,7 @@ function buildSchema(file, meta) {
     "priceRange": "₹₹",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Urrahat, Hari Bhushan Nagar",
+      "streetAddress": "In front of Shivank Herbal India, Urrahat, Hari Bhushan Nagar",
       "addressLocality": "Rewa",
       "addressRegion": "Madhya Pradesh",
       "postalCode": "486001",
@@ -560,8 +560,8 @@ function buildSchema(file, meta) {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 24.5362,
-      "longitude": 81.3037
+      "latitude": 24.543069,
+      "longitude": 81.308352
     },
     "founder": {
       "@type": "Person",
@@ -730,9 +730,9 @@ function ensureAdvancedHeadTags(html, file, meta) {
     ``,
     `<!-- Regional & Local SEO Tags (Rewa, MP, India) -->`,
     `<meta name="geo.region" content="IN-MP">`,
-    `<meta name="geo.placename" content="Urrahat, Hari Bhushan Nagar, Rewa, Madhya Pradesh 486001, India">`,
-    `<meta name="geo.position" content="24.5362;81.3037">`,
-    `<meta name="ICBM" content="24.5362, 81.3037">`,
+    `<meta name="geo.placename" content="In front of Shivank Herbal India, Urrahat, Hari Bhushan Nagar, Rewa, Madhya Pradesh 486001, India">`,
+    `<meta name="geo.position" content="24.543069;81.308352">`,
+    `<meta name="ICBM" content="24.543069, 81.308352">`,
     ``,
     `<!-- Open Graph / Facebook -->`,
     `<meta property="og:type" content="website" data-codenexus-seo>`,
