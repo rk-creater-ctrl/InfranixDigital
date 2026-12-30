@@ -563,6 +563,7 @@ function buildSchema(file, meta) {
       "latitude": 24.543069,
       "longitude": 81.308352
     },
+    "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJsyAmuthQqA0ReLbFatP6HpU",
     "founder": {
       "@type": "Person",
       "name": "Ritik Kushwaha",
@@ -576,6 +577,7 @@ function buildSchema(file, meta) {
       { "@type": "AdministrativeArea", "name": "Global" }
     ],
     "sameAs": [
+      "https://www.google.com/maps/place/?q=place_id:ChIJsyAmuthQqA0ReLbFatP6HpU",
       "https://www.linkedin.com/in/ritik-kushwaha-bb76a0355/",
       "https://github.com/rk-creater-ctrl",
       "https://x.com/_CodeNexus",
